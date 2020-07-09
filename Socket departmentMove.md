@@ -19,25 +19,6 @@
     }
    ```
 
-* **Server Example**
-  
-  ```php
-  //Create user
-  $user = User::fromUserID(14);
-
-  //Create Socket
-  $socket = new Socket();
-
-  //Get SocketID of User
-  $userSocketCode = $user->getSocketID();
-  
-  //Returns new UserVehicle
-  $newUserDepartment = UserDepartment::fromID(5);
-
-  //Emit Vehicle Details of new UserVehicle to user with $userSocketID
-  $socket->emitDepartmentMove($userSocketCode, $newUserDepartment->toBuyArray());
-  ``` 
-  
 *  **Client Example**
 
    ```javascript
