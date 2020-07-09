@@ -1,9 +1,9 @@
 **Wiki**
 
-* [Übersicht](/)
+* [Übersicht]()
 
 **API Schnitstellen**
-* [Übersicht](/API)
+* [Übersicht](API)
 
 **Socket Schnitstellen**
-* [Übersicht](/Socket)
+* [Übersicht](Socket)
