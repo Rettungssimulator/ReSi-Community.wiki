@@ -15,3 +15,23 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 * [/api/address/](API%20Address)
 
     Schnittstelle zur Bestimmung einer Addresse durch Längen- und Breitengrade
+    
+* [/api/authenticate/](API%20Authenticate)
+
+    Schnittstelle zum authentifizieren des Nutzers (Login)
+
+* [/api/latlng/](API%20LatLng)
+
+    Schnittstelle zur Bestimmung von Längen- und Breitengrade durch Addresssuche
+    
+* [/api/missions/](API%20Missions)
+
+    Schnittstelle gibt Details zu einem oder allen Einsätzen im Spiel wieder
+    
+* [/api/user/](API%20User)
+
+    Schnittstelle gibt Details zum eigenen Profil wieder
+    
+* [/api/userDepartments/](API%20User%20Departments)
+
+    Schnittstelle gibt Liste mit Gebäuden des Nutzers zurück
