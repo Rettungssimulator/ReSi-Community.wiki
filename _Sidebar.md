@@ -1,4 +1,4 @@
-**[Wiki](wiki)**
+**[Wiki](https://github.com/Rettungssimulator/ReSi-Community/wiki/)**
 
 **[API Schnitstellen](API)**
 * [/api/address/](API%20Address)
