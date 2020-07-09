@@ -1,13 +1,16 @@
 **Übersicht**
 ================
+***
 **Einleitung**
 ---
-Dokumentation der API Schnittstellen
+Dokumentation der Socket Trigger
 
-Alle Schnittstellen sind mit Bedacht zu nutzen und mit Resourcen schonendem Gedanken anzufragen.
-Die API steht allen Spielern frei zur Nutzung
+An Socket emits darf sich bei bedarf eingeklinkt werden um die übermittelten Daten mitzulesen und hierüber eigene lokale Spielerweiterungen zu betreiben
 
-Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten uns vor bei Bedarf eine Sperre zu verhängen.
-
+***
 **Schnittstellen**
 ---
+
+* [**departmentBuy**](departmentBuy.md)
+
+    Löst aus, wenn der Nutzer ein neues Gebäude erworben hat

@@ -1,9 +1,21 @@
 **Übersicht**
+================
+****
+
+**Einleitung**
 ---
-* [**API Dokumentation**](API/Übersicht.md)
+Dokumentation der API Schnittstellen
 
-    Dokumentation der ansprechbaren API Schnittstellen
-    
-* [**Socket Dokumentation**](Socket/Übersicht.md)
+Alle Schnittstellen sind mit Bedacht zu nutzen und mit Resourcen schonendem Gedanken anzufragen.
+Die API steht allen Spielern frei zur Nutzung
 
-    Dokumentation der Auslöser für Live Updates
+Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten uns vor bei Bedarf eine Sperre zu verhängen.
+
+****
+
+**Schnittstellen**
+---
+
+* [**/api/address/**](address.md)
+
+    Schnittstelle zur Bestimmung einer Addresse durch Längen- und Breitengrade

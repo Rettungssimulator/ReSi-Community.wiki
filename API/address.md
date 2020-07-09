@@ -1,10 +1,10 @@
 **/api/address/**
 ----
-  Returns Address nearest to given Lat-/ Longitude
+  Bestimmt die nächstgelegenste Addresse anhand von Längen- und Breitengraden
     
 * **URL**
 
-  /api/address/
+  `/api/address/`
 
 * **Authentication:**
 
@@ -31,7 +31,7 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `Address String`
+    **Content:** `Addresse`
  
 * **Error Response:**
 
