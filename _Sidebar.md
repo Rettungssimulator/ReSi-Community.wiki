@@ -1,9 +1,9 @@
 **Wiki**
 
-* [Übersicht](https://github.com/Rettungssimulator/ReSi-Community/wiki)
+* [Übersicht](/)
 
 **API Schnitstellen**
-* [Übersicht](https://github.com/Rettungssimulator/ReSi-Community/API)
+* [Übersicht](/API)
 
 **Socket Schnitstellen**
-* [Übersicht](https://github.com/Rettungssimulator/ReSi-Community/Socket)
+* [Übersicht](/Socket)
