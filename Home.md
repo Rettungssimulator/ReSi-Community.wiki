@@ -6,6 +6,6 @@ Die Verwendung der Schnittstellen zur Entwicklung und Nutzung von Automatisierun
 
     Dokumentation der ansprechbaren API Schnittstellen
     
-* [**Socket Dokumentation**](Socket/socket.md)
+* [**Socket Dokumentation**](Socket/Socket.md)
 
     Dokumentation der Auslöser für Live Updates
