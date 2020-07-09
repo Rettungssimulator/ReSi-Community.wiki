@@ -2,10 +2,10 @@
 ===
 Die Verwendung der Schnittstellen zur Entwicklung und Nutzung von Automatisierungen eines vom Betreiber festgelegten Grades ist untersagt.
 ****
-* [**API Dokumentation**](API/Übersicht.md)
+* [**API Dokumentation**](/Übersicht.md)
 
     Dokumentation der ansprechbaren API Schnittstellen
     
-* [**Socket Dokumentation**](Socket/Socket.md)
+* [**Socket Dokumentation**](/Socket.md)
 
     Dokumentation der Auslöser für Live Updates

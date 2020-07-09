@@ -1,7 +1,3 @@
-**Übersicht**
-================
-****
-
 **Einleitung**
 ---
 Dokumentation der API Schnittstellen
@@ -16,6 +12,6 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 **Schnittstellen**
 ---
 
-* [**/api/address/**](Address API.md)
+* [**/api/address/**](Address API)
 
     Schnittstelle zur Bestimmung einer Addresse durch Längen- und Breitengrade
