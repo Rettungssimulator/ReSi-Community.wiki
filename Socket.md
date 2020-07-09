@@ -11,6 +11,10 @@ An Socket emits darf sich bei bedarf eingeklinkt werden um die übermittelten Da
 **Schnittstellen**
 ---
 
-* [**departmentBuy**](departmentBuy.md)
+* [**departmentBuy**](Socket departmentBuy)
 
     Löst aus, wenn der Nutzer ein neues Gebäude erworben hat
+
+* [**departmentMove**](Socket departmentMove)
+
+    Löst aus, wenn der Nutzer ein Gebäude verschiebt

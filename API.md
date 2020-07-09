@@ -12,6 +12,6 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 **Schnittstellen**
 ---
 
-* [**/api/address/**](Address API)
+* [/api/address/](API%20Address)
 
     Schnittstelle zur Bestimmung einer Addresse durch Längen- und Breitengrade
