@@ -1,4 +1,4 @@
-**[Wiki]()**
+**[Wiki](wiki)**
 
 **[API Schnitstellen](API)**
 * [/api/address/](API%20Address)
