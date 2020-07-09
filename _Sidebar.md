@@ -1,6 +1,4 @@
-**Wiki**
-
-* [Übersicht]()
+**[Wiki]()**
 
 **[API Schnitstellen](API)**
 * [/api/address/](API%20Address)
