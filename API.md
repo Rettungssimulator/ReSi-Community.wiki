@@ -19,6 +19,14 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 * [/api/authenticate/](API%20Authenticate)
 
     Schnittstelle zum authentifizieren des Nutzers (Login)
+    
+* [/api/calculateDistance/](API%20Calculate%20Distance)
+
+    Schnittstelle zum berechnen der Distanz eines S1 Fahrzeuges zu einem Einsatz
+
+* [/api/deauthenticate/](API%20Deauthenticate)
+
+    Schnittstelle zum authentifizieren des Nutzers (Login)
 
 * [/api/latlng/](API%20LatLng)
 
@@ -35,3 +43,7 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 * [/api/userDepartments/](API%20User%20Departments)
 
     Schnittstelle gibt Liste mit Gebäuden des Nutzers zurück
+    
+* [/api/userDepartments/](API%20Vehicle%20Categories)
+
+    Schnittstelle gibt Liste mit Fahrzeug Kategorien zurück
