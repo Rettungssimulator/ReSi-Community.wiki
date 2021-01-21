@@ -21,6 +21,8 @@ An Socket emits darf sich bei bedarf eingeklinkt werden um die übermittelten Da
 
     Löst aus, wenn sich der Münzen Stand des Nutzers ändert
 
+___
+
 **Department Events**
 
 * [**departmentBuy**](Socket%20departmentBuy)

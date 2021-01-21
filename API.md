@@ -40,7 +40,7 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
     Schnittstelle gibt Details zum eigenen Profil wieder
     
-* [/api/userDepartments/](API%20User%20Departments)
+* [/api/userBuildings/](API%20User%20Buildings)
 
     Schnittstelle gibt Liste mit Gebäuden des Nutzers zurück
     

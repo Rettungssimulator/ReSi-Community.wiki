@@ -36,7 +36,8 @@
         muenzen : 250000,
         muenzenTotal : 550000,
         marken : 15,
-        usesDarkMode : true
+        usesDarkMode : true,
+        associationID: null
     } 
     ```
 

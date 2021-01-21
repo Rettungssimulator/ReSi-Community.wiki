@@ -1,10 +1,10 @@
-**/api/userDepartments/**
+**/api/userBuildings/**
 ----
   Gibt Liste mit Gebäuden des Spielers zurück
     
 * **URL**
 
-  /api/userDepartments/
+  /api/userBuildings/
 
 * **Authentication:**
 
@@ -33,8 +33,9 @@
         **Content:** 
         ```javascript 
         { 
-            "userDepartmentID" : 43,
-            "userDepartmentName" : "Name",
+            "userBuilingID" : 43,
+            "buildingType": 1,
+            "userBuildingName" : "Name",
             "level" : 3,
             "isHiring" : false,
             "location" : 
@@ -51,8 +52,9 @@
         ```javascript 
         [ 
             {
-                "userDepartmentID" : 43,
-                "userDepartmentName" : "Name",
+                "userBuildingID" : 43,
+                "buildingType": 1,
+                "userBuildingName" : "Name",
                 "level" : 3,
                 "isHiring" : false,
                 "location" : 
@@ -63,8 +65,9 @@
                 "address" : "Auf der Straße 3, 42069 Stadt"
             },
             {
-                "userDepartmentID" : 44,
-                "userDepartmentName" : "Name",
+                "userBuildingID" : 44,
+                "buildingType": 2,
+                "userBuildingName" : "Name",
                 "level" : 1,
                 "isHiring" : true,
                 "location" : 
