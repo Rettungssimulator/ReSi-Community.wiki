@@ -44,6 +44,6 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
     Schnittstelle gibt Liste mit Gebäuden des Nutzers zurück
     
-* [/api/userDepartments/](API%20Vehicle%20Categories)
+* [/api/userVehicles/](API%20Vehicle%20Categories)
 
     Schnittstelle gibt Liste mit Fahrzeug Kategorien zurück
