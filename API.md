@@ -26,7 +26,7 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 * [/api/deauthenticate/](API%20Deauthenticate)
 
-    Schnittstelle zum authentifizieren des Nutzers (Login)
+    Schnittstelle zum authentifizieren des Nutzers (Logout)
 
 * [/api/latlng/](API%20LatLng)
 
