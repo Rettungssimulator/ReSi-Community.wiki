@@ -11,6 +11,10 @@
         
     },
     "maxCalls":x,
+    "patients":{
+        "min":x,
+        "max":x
+    }
     "variants":[
         {
             "id":0,
@@ -82,6 +86,9 @@ Jeder Einsatz benötigt folgende Parameter auf oberster Ebene:
 * `maxCalls` int - Maximale Anzahl an Anrufern für diesen Einsatz
 * `variants` array - Einsatzvarianten
 
+Optional:
+* `patients` array [`min` int, `max` int] Anzahl der Verletzten
+
 Jeder Einsatz benötigt Variante 0. Dies ist die Standardvariante. 
 Jede Variante benötigt `calls`.
 Folgende Parameter können in Varianten definiert werden, und überschreiben dann die Werte aus der obersten Ebene:
@@ -89,6 +96,7 @@ Folgende Parameter können in Varianten definiert werden, und überschreiben dan
 * `credits` int - Vergütung
 * `neededVehicles` array - Benötigte Fahrzeuge
 * `maxCalls` int - Maximale Anzahl an Anrufern für diesen Einsatz
+* `patients` array [`min` int, `max` int] Anzahl der Verletzten
 
 ## Vergütung und Dauer
 `fireValue` und `credits` werden von uns mit einem Generator automatisch ausgerechnet. Dafür benötigen wir lediglich die geplante Einsatzdauer in Minuten, wenn alle benötigten Fahrzeuge vor Ort sind.
