@@ -9,3 +9,7 @@ Die Verwendung der Schnittstellen zur Entwicklung und Nutzung von Automatisierun
 * [**Socket Dokumentation**](Socket)
 
     Dokumentation der Auslöser für Live Updates
+
+* [**Einsatz & Anrufstruktur Dokumentation**](Einsatz-&-Anrufstruktur-Dokumentation)
+
+    Dokumentation über den Aufbau von Einsätzen und Anrufen
