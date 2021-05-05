@@ -84,7 +84,7 @@
 
     ```javascript
         $.ajax({
-            url: "/api/userDepartments",
+            url: "/api/userBuildings",
             dataType: "json",
             type : "GET",
             success : function(r) {

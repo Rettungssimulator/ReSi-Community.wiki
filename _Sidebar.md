@@ -2,6 +2,7 @@
 
 **[API Schnitstellen](API)**
 * [/api/address/](API%20Address)
+* [/api/association/](API%20Association.md)
 * [/api/authenticate/](API%20Authenticate)
 * [/api/calculateDistance/](API%20Calculate%20Distance)
 * [/api/deauthenticate/](API%20Deauthenticate)

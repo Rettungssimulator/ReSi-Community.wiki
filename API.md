@@ -15,7 +15,11 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 * [/api/address/](API%20Address)
 
     Schnittstelle zur Bestimmung einer Addresse durch Längen- und Breitengrade
-    
+
+* [/api/association/](API%20Association)
+
+  Schnittstelle zum auslesen von Verband Details
+
 * [/api/authenticate/](API%20Authenticate)
 
     Schnittstelle zum authentifizieren des Nutzers (Login)
@@ -44,6 +48,10 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
     Schnittstelle gibt Liste mit Gebäuden des Nutzers zurück
     
-* [/api/userDepartments/](API%20Vehicle%20Categories)
+* [/api/userVehicles/](API%20User%20Vehicles.md)
+
+    Schnittstelle gibt Liste mit Fahrzeugen des Nutzers zurück
+    
+* [/api/vehicleCategories/](API%20Vehicle%20Categories)
 
     Schnittstelle gibt Liste mit Fahrzeug Kategorien zurück
