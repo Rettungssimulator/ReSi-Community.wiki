@@ -9,14 +9,17 @@
 * [/api/latlng/](API%20LatLng)
 * [/api/missions/](API%20Missions)
 * [/api/user/](API%20User)
-* [/api/userDepartments/](API%20User%20Departments)
+* [/api/userBuildings/](API%20User%20Buildings)
 * [/api/vehicleCategories/](API%20Vehicle%20Categories)
 
 **[Socket Schnitstellen](Socket)**
 * General
 * * [markenUpdate](Socket%20markenUpdate)
 * * [muenzenUpdate](Socket%20muenzenUpdate)
-* Departments
+* * [associationMessage](Socket%20associationMessage)
+* Buildings
+* * [buildingAssigned](Socket%20buildingAssigned)
+* * [buildingDelete](Socket%20buildingDelete)
 * * [departmentBuy](Socket%20departmentBuy)
 * * [departmentMove](Socket%20departmentMove)
 * * [departmentRename](Socket%20departmentRename)
@@ -25,9 +28,14 @@
 * * [newMission](Socket%20newMission)
 * * [missionStatus](Socket%20missionStatus)
 * * [finishMission](Socket%20finishMission)
+* * [patientStatus](Socket%20patientStatus)
 * Vehicles
 * * [vehicleBuy](Socket%20vehicleBuy)
+* * [vehicleDelete](Socket%20vehicleDelete)
 * * [vehicleMove](Socket%20vehicleMove)
 * * [vehiclePath](Socket%20vehiclePath)
 * * [vehicleRename](Socket%20vehicleRename)
-* * [vehicleStatus](Socket%20vehicleStatus)
+* * [vehicleFMS](Socket%20vehicleFMS)
+* Course
+* * [courseStatus](Socket%20courseStatus)
+* * [newCourse](Socket%20newCourse)

@@ -13,6 +13,10 @@ An Socket emits darf sich bei bedarf eingeklinkt werden um die übermittelten Da
 
 **General Events**
 
+* [**associationMessage**](Socket%20associationMessage)
+
+  Wird ausgeführt, wenn eine Nachricht im Verband gesendet wird
+
 * [**markenUpdate**](Socket%20markenUpdate)
 
     Löst aus, wenn sich der Marken Stand des Nutzers ändert
@@ -23,8 +27,16 @@ An Socket emits darf sich bei bedarf eingeklinkt werden um die übermittelten Da
 
 ___
 
-**Department Events**
+**Building Events**
 
+* [**buildingAssigned**](Socket%20buildingAssigned)
+
+    Löst aus, wenn ein Gebäude einer Leitstelle untergeordnet wird
+  
+* [**buildingDelete**](Socket%20buildingDelete)
+
+    Löst aus, wenn ein Gebäude gelöscht wird
+  
 * [**departmentBuy**](Socket%20departmentBuy)
 
     Löst aus, wenn der Nutzer ein neues Gebäude erworben hat
@@ -55,6 +67,10 @@ ___
 * [**finishMission**](Socket%20finishMission)
 
     Löst aus, wenn der Einsatz eines Nutzers beendet wird
+  
+* [**patientStatus**](Socket%20patientStatus)
+
+    Löst aus, wenn ein Patient den Status ändert
     
 ___
 
@@ -63,6 +79,10 @@ ___
 * [**vehicleBuy**](Socket%20vehicleBuy)
 
     Löst aus, wenn der Nutzer ein neues Fahrzeug kauft
+  
+* [**vehicleDelete**](Socket%20vehicleDelete)
+
+    Löst aus, wenn der Nutzer ein neues Fahrzeug löscht/verkauft
     
 * [**vehicleMove**](Socket%20vehicleMove)
 
@@ -76,6 +96,18 @@ ___
 
     Löst aus, wenn der Benutzer ein Fahrzeug umbennent
     
-* [**vehicleStatus**](Socket%20vehicleStatus)
+* [**vehicleFMS**](Socket%20vehicleFMS)
 
     Löst aus, wenn sich der Status eines Fahrzeuges ändert
+
+___
+
+**Course Events**
+
+* [**courseStatus**](Socket%20courseStatus)
+
+  Wird ausgeführt, wenn ein Lehrgang den Status wechselt
+  
+* [**newCourse**](Socket%20newCourse)
+
+  Wird ausgeführt, wenn ein Lehrgang erstellt wird
