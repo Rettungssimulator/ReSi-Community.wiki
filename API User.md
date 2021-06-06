@@ -37,7 +37,8 @@
         muenzenTotal : 550000,
         marken : 15,
         usesDarkMode : true,
-        associationID: null
+        associationID: null,
+        toplistRank: 43
     } 
     ```
 
