@@ -30,6 +30,16 @@
             "neededVehicles":{
                 
             },
+            "radioMessageProbability": x,
+            "radioMessageVariants": [
+                {
+                    "id": 0,
+                    "radioMessages": [
+                        [x,y,z],
+                        [x,y]
+                     ]
+               }
+            ],
             "fireValue":x,
             "credits":x
         }
@@ -70,6 +80,16 @@
                 "lf":3,
                 "dlk": 1
             },
+            "radioMessageProbability": 90,
+            "radioMessageVariants": [
+                {
+                    "id": 0,
+                    "radioMessages": [
+                        [0,0],
+                        [5,60,70]
+                     ]
+               }
+            ],
             "fireValue":185,
             "credits":1500
         }
@@ -89,7 +109,7 @@ Jeder Einsatz benötigt folgende Parameter auf oberster Ebene:
 Optional:
 * `patients` array [`min` int, `max` int] Anzahl der Verletzten
 
-Jeder Einsatz benötigt Variante 0. Dies ist die Standardvariante. 
+Jeder Einsatz benötigt Variante 0. Dies ist die Standardvariante.  Jede weitere Variante bekommt eine fortlaufende Zahl als `id`.
 Jede Variante benötigt `calls`.
 Folgende Parameter können in Varianten definiert werden, und überschreiben dann die Werte aus der obersten Ebene:
 * `fireValue` int - Einsatzdauer [Bei reinen RD Einsätzen -> 1]
@@ -97,6 +117,20 @@ Folgende Parameter können in Varianten definiert werden, und überschreiben dan
 * `neededVehicles` array - Benötigte Fahrzeuge
 * `maxCalls` int - Maximale Anzahl an Anrufern für diesen Einsatz
 * `patients` array [`min` int, `max` int] Anzahl der Verletzten
+
+Folgende Parameter sind optional und regeln Funksprüche und Lagemeldungen in Einsatzvarianten:
+* `radioMessageProbability` int - Wahrscheinlichkeit für Funksprüche [1-100] - Notwendig wenn Funksprüche verfügbar sind
+* `radioMessageVariants` array - Funkspruchvarianten
+
+Parameter in einer Funkspruchvariante `radioMessageVariants`:
+* `id` int - Fortlaufende Nummer
+* `radioMessages` array - Funksprüche dieser Funkspruchvariante
+
+Parameter in `radioMessages`:
+Jeweils ein Array mit den Indexen `[x,y,z]`:
+* `x` int - notwendig - FunkspruchID aus `radioMessages.json`
+* `y` int - notwendig - Benötigter Einsatzfortschritt zum generieren dieser Lagemeldung [0-99] - Die Funksprüche in `radioMessages` müssen nach diesem Wert absteigend sortiert sein.
+* `z` int - optional - Wahrscheinlichkeit für das Auftreten dieser Lagemeldung [1-99] - Weglassen = 100
 
 ## Vergütung und Dauer
 `fireValue` und `credits` werden von uns mit einem Generator automatisch ausgerechnet. Dafür benötigen wir lediglich die geplante Einsatzdauer in Minuten, wenn alle benötigten Fahrzeuge vor Ort sind.
