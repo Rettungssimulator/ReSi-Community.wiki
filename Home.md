@@ -12,6 +12,6 @@ Die Verwendung der Schnittstellen zur Entwicklung und Nutzung von Automatisierun
 
   Dokumentation der Auslöser für Live Updates
 
-- [**Einsatz & Anrufstruktur Dokumentation**](Anrufstruktur-Dokumentation)
+- [**Anrufstruktur Dokumentation**](Anrufstruktur-Dokumentation)
 
   Dokumentation über den Aufbau von Einsätzen und Anrufen
