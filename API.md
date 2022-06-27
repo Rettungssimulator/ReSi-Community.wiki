@@ -24,6 +24,10 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
     Schnittstelle zum authentifizieren des Nutzers (Login)
     
+* [/api/buildings/](API%20Buildings)
+
+    Gibt Gebäudetypen zurück
+    
 * [/api/calculateDistance/](API%20Calculate%20Distance)
 
     Schnittstelle zum berechnen der Distanz eines S1 Fahrzeuges zu einem Einsatz

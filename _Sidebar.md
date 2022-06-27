@@ -4,6 +4,7 @@
 * [/api/address/](API%20Address)
 * [/api/association/](API%20Association)
 * [/api/authenticate/](API%20Authenticate)
+* [/api/buildings/](API%20Buildings)
 * [/api/calculateDistance/](API%20Calculate%20Distance)
 * [/api/deauthenticate/](API%20Deauthenticate)
 * [/api/latlng/](API%20LatLng)

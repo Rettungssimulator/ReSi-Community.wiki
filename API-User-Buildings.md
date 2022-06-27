@@ -38,6 +38,8 @@
             "userBuildingName" : "Name",
             "level" : 3,
             "isHiring" : false,
+            "personalCount" : 11,
+            "maxNeededPersonalCount" : 14,
             "location" : 
             {
                 "lat" : 51.42069,
@@ -57,6 +59,8 @@
                 "userBuildingName" : "Name",
                 "level" : 3,
                 "isHiring" : false,
+                "personalCount" : 18,
+                "maxNeededPersonalCount" : 12,
                 "location" : 
                 {
                     "lat" : 51.42069,
@@ -70,6 +74,8 @@
                 "userBuildingName" : "Name",
                 "level" : 1,
                 "isHiring" : true,
+                "personalCount" : 9,
+                "maxNeededPersonalCount" : 18,
                 "location" : 
                 {
                     "lat" : 52.53251,
