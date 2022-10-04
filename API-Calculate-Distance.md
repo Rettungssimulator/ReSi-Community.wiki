@@ -38,7 +38,6 @@
         $.ajax({
             url: "/api/calculateDistance",
             type : "GET",
-            dataType: "json",
             data: {
                 "userVehicleID": 42,
                 "userMissionID": 1337
