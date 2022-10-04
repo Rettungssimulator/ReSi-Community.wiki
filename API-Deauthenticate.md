@@ -34,6 +34,7 @@
         $.ajax({
             url: "/api/deauthenticate",
             type : "GET",
+            dataType: "json",
             success : function(r) {
               console.log(r);
             }
