@@ -9,7 +9,7 @@
 
    ```json
     {
-      "userCourseID": 505,
+      "userCourseID": "505",
       "userCoursestatus": 3,
       "statusColorID": 2,
       "statusText": "Aktiv",
