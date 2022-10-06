@@ -9,10 +9,10 @@ Wird ausgeführt, wenn ein Lehrgang erstellt wird
 
    ```json
     {
-      "userCourseID": 57,
-      "courseID": 2,
+      "userCourseID": "57",
+      "courseID": "2",
       "courseName": "Gefahrgut",
-      "userDepartmentID": 31,
+      "userDepartmentID": "31",
       "countUserCoursePersonal": 3,
       "countUserCoursePersonalOnArrival": 0
     }
