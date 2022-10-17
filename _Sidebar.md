@@ -2,7 +2,7 @@
 
 **[API Schnitstellen](API)**
 
-- [/aoo/](aao)
+- [/aao/](aao)
 - [/address/](address)
 - [/association/](association)
 - [/authenticate/](authenticate)
