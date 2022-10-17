@@ -14,11 +14,11 @@ An Socket emits darf sich bei Bedarf eingeklinkt werden um die übermittelten Da
 
 **General Events**
 
-- [**markenUpdate**](markenUpdate.md)
+- [**markenUpdate**](markenUpdate)
 
   Löst aus, wenn sich der Marken Stand des Nutzers ändert
 
-- [**muenzenUpdate**](muenzenUpdate.md)
+- [**muenzenUpdate**](muenzenUpdate)
 
   Löst aus, wenn sich der Münzen Stand des Nutzers ändert
 
@@ -26,23 +26,23 @@ An Socket emits darf sich bei Bedarf eingeklinkt werden um die übermittelten Da
 
 **Building Events**
 
-- [**buildingAssigned**](buildingAssigned.md)
+- [**buildingAssigned**](buildingAssigned)
 
   Löst aus, wenn ein Gebäude einer Leitstelle untergeordnet wird
 
-- [**buildingDelete**](buildingDelete.md)
+- [**buildingDelete**](buildingDelete)
 
   Löst aus, wenn ein Gebäude gelöscht wird
 
-- [**departmentBuy**](departmentBuy.md)
+- [**departmentBuy**](departmentBuy)
 
   Löst aus, wenn der Nutzer ein neues Gebäude erworben hat
 
-- [**departmentMove**](departmentMove.md)
+- [**departmentMove**](departmentMove)
 
   Löst aus, wenn der Nutzer ein Gebäude verschiebt
 
-- [**departmentRename**](departmentRename.md)
+- [**departmentRename**](departmentRename)
 
   Löst aus, wenn der Nutzer ein Gebäude umbennent
 
@@ -50,23 +50,23 @@ An Socket emits darf sich bei Bedarf eingeklinkt werden um die übermittelten Da
 
 **Mission Events**
 
-- [**newCall**](newCall.md)
+- [**newCall**](newCall)
 
   Löst aus, wenn der Nutzer einen neuen Anruf erhält
 
-- [**newMission**](newMission.md)
+- [**newMission**](newMission)
 
   Löst aus, wenn der Nutzer einen neuen Einsatz eröffnet
 
-- [**missionStatus**](missionStatus.md)
+- [**missionStatus**](missionStatus)
 
   Löst aus, wenn der Einsatz eines Nutzers seinen Status verändert
 
-- [**finishMission**](finishMission.md)
+- [**finishMission**](finishMission)
 
   Löst aus, wenn der Einsatz eines Nutzers beendet wird
 
-- [**patientStatus**](patientStatus.md)
+- [**patientStatus**](patientStatus)
 
   Löst aus, wenn ein Patient den Status ändert
 
@@ -74,27 +74,27 @@ An Socket emits darf sich bei Bedarf eingeklinkt werden um die übermittelten Da
 
 **Vehicle Events**
 
-- [**vehicleBuy**](vehicleBuy.md)
+- [**vehicleBuy**](vehicleBuy)
 
   Löst aus, wenn der Nutzer ein neues Fahrzeug kauft
 
-- [**vehicleDelete**](vehicleDelete.md)
+- [**vehicleDelete**](vehicleDelete)
 
   Löst aus, wenn der Nutzer ein neues Fahrzeug löscht/verkauft
 
-- [**vehicleFMS**](vehicleFMS.md)
+- [**vehicleFMS**](vehicleFMS)
 
   Löst aus, wenn sich der Status eines Fahrzeuges ändert
 
-- [**vehicleMove**](vehicleMove.md)
+- [**vehicleMove**](vehicleMove)
 
   Löst aus, wenn der Nutzer ein Fahrzeug auf eine andere Wache verlegt
 
-- [**vehiclePath**](vehiclePath.md)
+- [**vehiclePath**](vehiclePath)
 
   Löst aus, wenn das Fahrzeug eines Nutzers eine neue Route erhält
 
-- [**vehicleRename**](vehicleRename.md)
+- [**vehicleRename**](vehicleRename)
 
   Löst aus, wenn der Benutzer ein Fahrzeug umbennent
 
@@ -102,11 +102,11 @@ An Socket emits darf sich bei Bedarf eingeklinkt werden um die übermittelten Da
 
 **Course Events**
 
-- [**courseStatus**](courseStatus.md)
+- [**courseStatus**](courseStatus)
 
   Wird ausgeführt, wenn ein Lehrgang den Status wechselt
 
-- [**newCourse**](newCourse.md)
+- [**newCourse**](newCourse)
 
   Wird ausgeführt, wenn ein Lehrgang erstellt wird
 
@@ -114,10 +114,10 @@ An Socket emits darf sich bei Bedarf eingeklinkt werden um die übermittelten Da
 
 **Association Events**
 
-- [**associationCustomMissionLog**](associationCustomMissionLog.md)
+- [**associationCustomMissionLog**](associationCustomMissionLog)
 
   Wird ausgeführt, wenn eine Nachricht von einem Spieler in den Einsatzlog eines freigebenen Einsatzes gesendet wird.
 
-- [**associationMessage**](associationMessage.md)
+- [**associationMessage**](associationMessage)
 
   Wird ausgeführt, wenn eine Nachricht im Verband gesendet wird
