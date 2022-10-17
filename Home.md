@@ -4,11 +4,11 @@ Die Verwendung der Schnittstellen zur Entwicklung und Nutzung von Automatisierun
 
 ---
 
-- [**API Dokumentation**](API/API.md)
+- [**API Dokumentation**](API.md)
 
   Dokumentation der ansprechbaren API Schnittstellen
 
-- [**Socket Dokumentation**](Socket/Socket.md)
+- [**Socket Dokumentation**](Socket.md)
 
   Dokumentation der Auslöser für Live Updates
 
