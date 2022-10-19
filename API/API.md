@@ -11,7 +11,7 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 ## **Schnittstellen**
 
-- [/api/aoo/](aao)
+- [/api/aao/](aao)
 
   Schnittstelle für Aktionen für die AAO
 
@@ -21,15 +21,15 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 - [/api/association/](association)
 
-  Schnittstelle zum auslesen von Verband Details
+  Schnittstelle zum Auslesen von Verband Details
 
 - [/api/authenticate/](authenticate)
 
-  Schnittstelle zum authentifizieren des Nutzers (Login)
+  Schnittstelle zum Authentifizieren des Nutzers (Login)
 
 - [/api/backalarm/](backalarm)
 
-  Schnittstelle zum zurückalamieren von Einheiten
+  Schnittstelle zum Zurückalamieren von Einheiten
 
 - [/api/buildings/](buildings)
 
@@ -37,15 +37,15 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 - [/api/buyDepartment/](buyDepartment)
 
-  Schnittstelle zum kaufen eines Gebäudes
+  Schnittstelle zum Kaufen eines Gebäudes
 
 - [/api/buyVehicle/](buyVehicle)
 
-  Schnittstelle zum kaufen eines Fahrzeuges
+  Schnittstelle zum Kaufen eines Fahrzeuges
 
 - [/api/calculateDistance/](calculateDistance)
 
-  Schnittstelle zum berechnen der Distanz eines S1 Fahrzeuges zu einem Einsatz
+  Schnittstelle zum Berechnen der Distanz eines S1 Fahrzeuges zu einem Einsatz
 
 - [/api/createCourse/](createCourse)
 
@@ -53,39 +53,39 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 - [/api/deauthenticate/](deauthenticate)
 
-  Schnittstelle zum authentifizieren des Nutzers (Logout)
+  Schnittstelle zum Deauthentifizieren des Nutzers (Logout)
 
 - [/api/deleteAssociationChatMessage/](deleteAssociationChatMessage)
 
-  Schnittstelle zum löschen einer Nachricht im Verbandschat
+  Schnittstelle zum Löschen einer Nachricht im Verbandschat
 
 - [/api/editAssociation/](editAssociation)
 
-  Schnittstelle zum bearbeiten des Verbandes
+  Schnittstelle zum Bearbeiten des Verbandes
 
 - [/api/editDepartment/](editDepartment)
 
-  Schnittstelle zum bearbeiten eines Gebäudes
+  Schnittstelle zum Bearbeiten eines Gebäudes
 
 - [/api/editVehicle/](editVehicle)
 
-  Schnittstelle zum bearbeiten eines Fahrzeugs
+  Schnittstelle zum Bearbeiten eines Fahrzeugs
 
 - [/api/editVehicleGraphic/](editVehicleGraphic)
 
-  Schnittstelle zum bearbeiten einer Fahrzeuggrafik
+  Schnittstelle zum Bearbeiten einer Fahrzeuggrafik
 
 - [/api/editVehicleGraphicSet/](editVehicleGraphicSet)
 
-  Schnittstelle zum bearbeiten eines Fahrzeuggrafiksets
+  Schnittstelle zum Bearbeiten eines Fahrzeuggrafiksets
 
 - [/api/hoverCard/](hoverCard)
 
-  Schnittstelle um Inhalt der für eine Hovercard zu erhalten
+  Schnittstelle, um Inhalt der für eine Hovercard zu erhalten
 
 - [/api/joinAssociation/](joinAssociation)
 
-  Schnittstelle zum beitreten eines Verbandes
+  Schnittstelle zum Beitreten eines Verbandes
 
 - [/api/latlng/](latLng)
 
@@ -93,19 +93,19 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 - [/api/leaveAssociation/](leaveAssociation)
 
-  Schnittstelle zum verlassen eines Verbandes
+  Schnittstelle zum Verlassen eines Verbandes
 
 - [/api/loadAssociationChatMessages/](loadAssociationChatMessages)
 
-  Schnittstelle zum laden von Verbandschatnachrichten
+  Schnittstelle zum Laden von Verbandschatnachrichten
 
 - [/api/manageAssociationUser/](manageAssociationUser)
 
-  Schnittstelle zum verwalten von Verbandsmitgliedern
+  Schnittstelle zum Verwalten von Verbandsmitgliedern
 
 - [/api/markAssociationChatRead/](markAssociationChatRead)
 
-  Schnittstelle um den Verbandschat als gelesen zu makieren
+  Schnittstelle, um den Verbandschat als gelesen zu makieren
 
 - [/api/missions/](missions)
 
@@ -113,27 +113,27 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 - [/api/s5/](s5)
 
-  Schnittstelle um Patienten ins Krankenhaus zuschicken oder zu entlassen
+  Schnittstelle, um Patienten ins Krankenhaus zuschicken oder zu entlassen
 
 - [/api/sellVehicle/](sellVehicle)
 
-  Schnittstelle zum verkaufen eines Fahrzeuges
+  Schnittstelle zum Verkaufen eines Fahrzeuges
 
 - [/api/sendAssociationChatMessage/](sendAssociationChatMessage)
 
-  Schnittstelle zum senden einer Nachricht in den Verbandschat
+  Schnittstelle zum Senden einer Nachricht in den Verbandschat
 
 - [/api/sendCustomMissionLog/](sendCustomMissionLog)
 
-  Schnittstelle zum senden einer eigenen Nachricht in den Einsatzlog
+  Schnittstelle zum Senden einer eigenen Nachricht in den Einsatzlog
 
 - [/api/shareMission/](shareMission)
 
-  Schnittstelle zum freigeben eines Einsatzes
+  Schnittstelle zum Freigeben eines Einsatzes
 
 - [/api/upgradeDepartment/](upgradeDepartment)
 
-  Schnittstelle zum ausbauen eines Gebäudes
+  Schnittstelle zum Ausbauen eines Gebäudes
 
 - [/api/user/](user)
 
@@ -145,7 +145,7 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 - [/api/userPersonal/](userPersonal)
 
-  Schnittstelle zum planen von Kursen für das Personal und zuweisen zu Fahrzeugen
+  Schnittstelle zum Planen von Kursen für das Personal und dem Zuweisen zu Fahrzeugen
 
 - [/api/userVehicles/](userVehicles)
 
@@ -157,4 +157,4 @@ Manche Schnittstellen sind nur für gewisse Nutzer verwendbar und wir behalten u
 
 - [/api/vehicleGraphicMarker/](vehicleGraphicMarker)
 
-  Schnittstelle zum erhalt der Daten für die Fahrzeuggrafik
+  Schnittstelle zum Erhalt der Daten für die Fahrzeuggrafik
