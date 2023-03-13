@@ -8,14 +8,15 @@
 * **Event Receive Content**
 
     ```js
-    const userPatientStatus = 
-      {
-          1: "At Mission",
-          2: "Getting treated at mission",
-          3: "In Vehicle",
-          4: "In Building",
-          5: "Released"
-      }
+    const USER_PATIENTS_STATUS =
+    {
+        'AT_MISSION': 1,
+        'TREATMENT': 2,
+        'WAITING': 3,
+        'IN_VEHICLE': 4,
+        'IN_BUILDING': 5,
+        'RELEASED': 6
+    };
     ```
 
    ```json
