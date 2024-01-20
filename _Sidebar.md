@@ -5,7 +5,6 @@
 - [/aao/](aao)
 - [/address/](address)
 - [/association/](association)
-- [/authenticate/](authenticate)
 - [/backalarm/](backalarm)
 - [/buildings/](buildings)
 - [/buyDepartment/](buyDepartment)
