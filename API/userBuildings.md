@@ -45,7 +45,8 @@
                 "lat" : 51.42069,
                 "lng" : 9.42069
             },
-            "address" : "Auf der Straße 3, 42069 Stadt"
+            "address" : "Auf der Straße 3, 42069 Stadt",
+            "assignedControlCenterID" : "<int|null>"
         }
         ```
     
@@ -66,7 +67,8 @@
                     "lat" : 51.42069,
                     "lng" : 9.42069
                 },
-                "address" : "Auf der Straße 3, 42069 Stadt"
+                "address" : "Auf der Straße 3, 42069 Stadt",
+                "assignedControlCenterID" : "<int|null>"
             },
             {
                 "userBuildingID" : 44,
@@ -81,7 +83,8 @@
                     "lat" : 52.53251,
                     "lng" : 6.4251
                 },
-                "address" : "Auf dem Weg 52, 95241 Ort"
+                "address" : "Auf dem Weg 52, 95241 Ort",
+                "assignedControlCenterID" : "<int|null>"
             }
         ]
         ```
