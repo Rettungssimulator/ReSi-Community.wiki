@@ -31,24 +31,32 @@
     **Content:** 
     ```javascript
     [
-        { 
-            id : 0,
-            name : "Mülleimerbrand",
-            firevalue : 300,
-            credits : 600,
-            icon : "fire",
-            neededVehicles : 
-                {
-                    LF : 1
-                },
-            maxCalls : 1,
-            calls: ["0", "1"]
-        } 
+        {
+           "id": 0,
+           "name": "Mülleimerbrand",
+           "icon": "binFire",
+           "maxCalls": 1,
+           "fireValue": 107,
+           "duration": 135,
+           "credits": 900,
+           "maxCredits": 1500,
+           "neededVehicles": {
+             "lf": 1
+           },
+           "calls": [
+             0,
+             1
+           ],
+           "poi": 10,
+           "needsPOI": false,
+           "radioMessageProbability": 10
+        }
     ]
     ```
        
     * **Code:** 200 <br />
-    **Content:** 
+    **Content:**
+    (example not up to date)
     ```javascript 
         { 
             id : 4,
