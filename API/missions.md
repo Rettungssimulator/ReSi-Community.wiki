@@ -36,7 +36,6 @@
            "name": "Mülleimerbrand",
            "icon": "binFire",
            "maxCalls": 1,
-           "fireValue": 107,
            "duration": 135,
            "credits": 900,
            "maxCredits": 1500,
@@ -46,10 +45,7 @@
            "calls": [
              0,
              1
-           ],
-           "poi": 10,
-           "needsPOI": false,
-           "radioMessageProbability": 10
+           ]
         }
     ]
     ```
